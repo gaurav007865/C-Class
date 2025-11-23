@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gmedia - Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="nav-left">
+        <img src="logo.png" class="nav-logo">
+        <span class="brand-name">Gmedia</span>
+    </div>
+    <div class="nav-right">
+        <a href="home.html" class="nav-icon">🏠</a>
+        <a href="create.html" class="nav-icon">➕</a>
+    </div>
+</nav>
+
+<div class="profile-header">
+    <img id="profile_pic" class="profile-photo">
+
+    <h2 id="profile_name"></h2>
+    <p id="profile_email" class="profile-email"></p>
+    <p id="profile_bio" class="profile-bio"></p>
+
+    <div class="profile-stats">
+        <div>
+            <h3 id="post_count">0</h3>
+            <span>Posts</span>
+        </div>
+
+        <div>
+            <h3>128</h3>
+            <span>Followers</span>
+        </div>
+
+        <div>
+            <h3>87</h3>
+            <span>Following</span>
+        </div>
+    </div>
+
+    <button class="edit-btn">Edit Profile</button>
+</div>
+
+<div class="profile-posts" id="profile_posts">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

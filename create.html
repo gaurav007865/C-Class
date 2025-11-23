@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Create Post - Gmedia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="nav-left">
+        <img src="logo.png" class="nav-logo">
+        <span class="brand-name">Create Post</span>
+    </div>
+
+    <div class="nav-right">
+        <a href="home.html" class="nav-icon">🏠</a>
+    </div>
+</nav>
+
+<div class="post-create-box">
+    <h2>Create a New Post</h2>
+
+    <textarea id="caption" placeholder="Write a caption..."></textarea>
+    <input id="image_url" placeholder="Image URL">
+
+    <button onclick="createPost()" class="post-btn">Post</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

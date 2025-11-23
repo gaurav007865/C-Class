@@ -1,0 +1,154 @@
+/* ========== GLOBAL THEME ========== */
+
+:root {
+  --bg: #ffffff;
+  --text: #111;
+  --card: #f5f5f5;
+  --border: #ddd;
+  --primary: #0077ff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #000;
+    --text: #fff;
+    --card: #111;
+    --border: #333;
+    --primary: #3b82f6;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  font-family: "Segoe UI", Arial;
+  color: var(--text);
+}
+
+/* NAVBAR */
+.navbar {
+  width: 100%;
+  background: var(--card);
+  padding: 10px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+}
+
+.nav-logo {
+  width: 36px;
+}
+
+.brand-name {
+  font-size: 20px;
+  font-weight: bold;
+  margin-left: 8px;
+}
+
+.nav-icon {
+  font-size: 24px;
+  margin-left: 18px;
+  text-decoration: none;
+  color: var(--text);
+}
+
+/* FEED */
+.feed-container {
+  max-width: 500px;
+  margin: auto;
+  padding: 20px 0;
+}
+
+.post {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+.post img {
+  width: 100%;
+}
+
+.post-content {
+  padding: 14px;
+}
+
+.post-caption {
+  margin: 10px 0;
+  font-size: 15px;
+}
+
+/* PROFILE HEADER */
+.profile-header {
+  text-align: center;
+  padding: 25px;
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+}
+
+.profile-photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid var(--primary);
+}
+
+.profile-email {
+  color: gray;
+  margin-top: -6px;
+}
+
+.profile-stats {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 20px 0;
+}
+
+.profile-stats div {
+  text-align: center;
+}
+
+.edit-btn {
+  padding: 10px 20px;
+  border: none;
+  background: var(--primary);
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* CREATE POST */
+.post-create-box {
+  max-width: 500px;
+  margin: 40px auto;
+  background: var(--card);
+  padding: 20px;
+  border-radius: 12px;
+}
+
+textarea, input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+}
+
+.post-btn {
+  margin-top: 15px;
+  padding: 12px;
+  width: 100%;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+}
